@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="style.css?v=2">
+  <script src="theme.js?v=1"></script>
+  <link rel="stylesheet" href="style.css?v=3">
   <title>关于 | 博客</title>
 </head>
 <body>
@@ -11,11 +12,17 @@
   <div class="page">
     <header class="masthead">
       <a class="brand" href="index.html">博客</a>
-      <nav aria-label="主导航">
-        <a href="index.html">首页</a>
-        <a href="archive.html">文章</a>
-        <a href="about.html" aria-current="page">关于</a>
-      </nav>
+      <div class="header-controls">
+        <nav aria-label="主导航">
+          <a href="index.html">首页</a>
+          <a href="archive.html">文章</a>
+          <a href="about.html" aria-current="page">关于</a>
+        </nav>
+        <button class="theme-toggle" type="button" role="switch" aria-label="深色模式" aria-checked="false" hidden>
+          <span>深色</span>
+          <span class="theme-track" aria-hidden="true"></span>
+        </button>
+      </div>
     </header>
     <main id="main">
       <header class="intro intro-compact">
@@ -24,6 +31,10 @@
       <div class="prose">
         <p>关于页面待填写。</p>
       </div>
+      <figure class="verse about-verse">
+        <blockquote><p>光照在黑暗里，黑暗却不接受光。</p></blockquote>
+        <figcaption>约翰福音 1:5 · 和合本</figcaption>
+      </figure>
     </main>
   </div>
 </body>

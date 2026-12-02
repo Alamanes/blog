@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="style.css?v=2">
+  <script src="theme.js?v=1"></script>
+  <link rel="stylesheet" href="style.css?v=3">
   <title>文章归档 | 博客</title>
 </head>
 <body>
@@ -11,11 +12,17 @@
   <div class="page">
     <header class="masthead">
       <a class="brand" href="index.html">博客</a>
-      <nav aria-label="主导航">
-        <a href="index.html">首页</a>
-        <a href="archive.html" aria-current="page">文章</a>
-        <a href="about.html">关于</a>
-      </nav>
+      <div class="header-controls">
+        <nav aria-label="主导航">
+          <a href="index.html">首页</a>
+          <a href="archive.html" aria-current="page">文章</a>
+          <a href="about.html">关于</a>
+        </nav>
+        <button class="theme-toggle" type="button" role="switch" aria-label="深色模式" aria-checked="false" hidden>
+          <span>深色</span>
+          <span class="theme-track" aria-hidden="true"></span>
+        </button>
+      </div>
     </header>
     <main id="main">
       <header class="intro intro-compact">
@@ -23,9 +30,15 @@
       </header>
       <ul class="entries" aria-label="文章列表">
         <li>
-          <a class="entry" href="sample-post.html" aria-labelledby="entry-title" aria-describedby="entry-summary">
-            <h2 id="entry-title">示例文章</h2>
-            <p id="entry-summary">文章摘要待填写。</p>
+          <a class="entry" href="archinstall-too-convenient.html" aria-labelledby="archinstall-too-convenient-title" aria-describedby="archinstall-too-convenient-summary">
+            <h2 id="archinstall-too-convenient-title">我艹啊，archinstall 太方便了</h2>
+            <p id="archinstall-too-convenient-summary"><time datetime="2026-07-24">2026年7月24日</time>一次用 archinstall 安装 Arch Linux 的随笔。</p>
+          </a>
+        </li>
+        <li>
+          <a class="entry" href="yesterdays-fools.html" aria-labelledby="yesterdays-fools-title" aria-describedby="yesterdays-fools-summary">
+            <h2 id="yesterdays-fools-title">以前的人真笨，以前的人真难</h2>
+            <p id="yesterdays-fools-summary"><time datetime="2026-07-14">2026年7月14日</time>从一百年后回望今天，谈职业、选择与生存。</p>
           </a>
         </li>
       </ul>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="theme.js?v=1"></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <title>我艹啊，archinstall 太方便了 | 博客</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="page">
+    <header class="masthead">
+      <a class="brand" href="index.html">博客</a>
+      <div class="header-controls">
+        <nav aria-label="主导航">
+          <a href="index.html">首页</a>
+          <a href="archive.html">文章</a>
+          <a href="about.html">关于</a>
+        </nav>
+        <button class="theme-toggle" type="button" role="switch" aria-label="深色模式" aria-checked="false" hidden>
+          <span>深色</span>
+          <span class="theme-track" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <article class="post">
+        <header class="post-heading">
+          <a class="back-link" href="archive.html">文章归档</a>
+          <p class="post-date"><time datetime="2026-07-24">2026年7月24日</time></p>
+          <h1>我艹啊，archinstall 太方便了</h1>
+          <p class="lede">一次用 archinstall 安装 Arch Linux 的随笔。</p>
+        </header>
+        <div class="prose post-body">
+          <blockquote>
+          <p>本博客由 AI 生成，未经人类编辑。</p>
+          </blockquote>
+          <p>我艹，archinstall 太方便了。</p>
+          <p>我知道我知道，Arch 玩家圈有个不成文的规矩：你得手搓 <code>arch-chroot</code>，你得自己 <code>fdisk</code> 分区，你得看着 <code>pacstrap</code> 的进度条感受生命的意义，这样你才算真正”安装了 Arch”。</p>
+          <p>我以前也是这么信的。</p>
+          <p>每次重装系统，我都要端着那本 Arch Wiki 像念经一样，一步一步来——分区，挂载，<code>genfstab</code>，<code>chroot</code>，配时区，设 locale，装 bootloader。不敢漏一步，漏一步就从头再来。一套流程下来至少四十分钟，中间还可能因为网卡固件没装对心态炸裂。</p>
+          <p>然后今天我心血来潮试了一下 <code>archinstall</code>。</p>
+          <pre tabindex="0"><code>archinstall</code></pre>
+          <p>对，就这。一个命令。</p>
+          <p>它弹出一个 TUI，里面清清楚楚列着：键盘布局、磁盘配置、文件系统、桌面环境、显卡驱动、额外包。我选了 BTRFS + 加密 + KDE，回车，去倒了杯水。</p>
+          <p>回来的时候系统已经装好了。GRUB 装好了，网络管理器装好了，连 SDDM 都自动启用了。<strong>前后不到五分钟。</strong></p>
+          <p>我当时表情大概是这样：😦</p>
+          <p>我感觉我这几年手搓安装练出来的肌肉记忆突然贬值了。就像你苦练了十年算盘，然后有人掏出一个计算器说”喏”。</p>
+          <p>我知道肯定有人要说：用 archinstall 装的那能叫 Arch 吗？那你得理解什么叫”Arch 精神”——不是受罪，是 KISS（Keep It Simple, Stupid）。当你的工具能帮你五分钟做完原本四十分钟的重复劳动，你还非要去手搓，那不叫硬核，那叫自虐。</p>
+          <p>况且装完之后的 Arch 还是那个 Arch。一样的 <code>pacman -Syu</code>，一样的 AUR，一样的 Rolling Release。入口变了而已，灵魂没变。</p>
+          <p>总之，我现在就是那种”真香”的表情。</p>
+          <p>如果你还没试过 archinstall，下次重装的时候给个机会。省下的时间去读读 Arch Wiki 里真正有用的东西，比如 <code>systemd</code> 怎么用，而不是把时间浪费在 <code>fdisk</code> 和 <code>grub-install</code> 的参数上。</p>
+          <p><strong>五分钟装好 Arch，多出来的时间还能干点别的。</strong></p>
+          <p>比如说——发一篇博客吐槽一下自己以前的愚蠢。</p>
+        </div>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

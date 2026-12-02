@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="一个静态博客模板。">
-  <link rel="stylesheet" href="style.css?v=2">
+  <meta name="description" content="博客首页与近期文章。">
+  <script src="theme.js?v=1"></script>
+  <link rel="stylesheet" href="style.css?v=3">
   <title>博客</title>
 </head>
 <body>
@@ -12,16 +13,25 @@
   <div class="page">
     <header class="masthead">
       <a class="brand" href="index.html">博客</a>
-      <nav aria-label="主导航">
-        <a href="index.html" aria-current="page">首页</a>
-        <a href="archive.html">文章</a>
-        <a href="about.html">关于</a>
-      </nav>
+      <div class="header-controls">
+        <nav aria-label="主导航">
+          <a href="index.html" aria-current="page">首页</a>
+          <a href="archive.html">文章</a>
+          <a href="about.html">关于</a>
+        </nav>
+        <button class="theme-toggle" type="button" role="switch" aria-label="深色模式" aria-checked="false" hidden>
+          <span>深色</span>
+          <span class="theme-track" aria-hidden="true"></span>
+        </button>
+      </div>
     </header>
     <main id="main">
-      <header class="intro">
+      <header class="intro intro-home">
         <h1>博客</h1>
-        <p class="lede">站点简介待填写。</p>
+        <figure class="verse">
+          <blockquote><p>你的话是我脚前的灯，是我路上的光。</p></blockquote>
+          <figcaption>诗篇 119:105 · 和合本</figcaption>
+        </figure>
       </header>
       <section class="latest" aria-labelledby="latest-title">
         <div class="section-heading">
@@ -29,10 +39,13 @@
           <a href="archive.html">查看归档</a>
         </div>
         <article>
-          <a class="feature" href="sample-post.html" aria-labelledby="feature-title" aria-describedby="feature-summary">
-            <h3 id="feature-title">示例文章</h3>
+          <a class="feature" href="archinstall-too-convenient.html" aria-labelledby="feature-title" aria-describedby="feature-summary">
+            <h3 id="feature-title">我艹啊，archinstall 太方便了</h3>
             <div class="feature-details">
-              <p id="feature-summary">文章摘要待填写。</p>
+              <div>
+                <time datetime="2026-07-24">2026年7月24日</time>
+                <p id="feature-summary">一次用 archinstall 安装 Arch Linux 的随笔。</p>
+              </div>
               <span class="feature-action" aria-hidden="true">阅读文章</span>
             </div>
           </a>
