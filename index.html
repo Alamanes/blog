@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="一个静态博客模板。">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   <title>博客</title>
 </head>
 <body>
@@ -19,28 +19,26 @@
       </nav>
     </header>
     <main id="main">
-      <section class="hero" aria-labelledby="page-title">
-        <div>
-          <h1 id="page-title">博客</h1>
-          <p class="lede">站点简介待填写。</p>
-        </div>
-        <div class="hero-art" aria-hidden="true"></div>
-      </section>
-      <section class="listing" aria-labelledby="latest-title">
+      <header class="intro">
+        <h1>博客</h1>
+        <p class="lede">站点简介待填写。</p>
+      </header>
+      <section class="latest" aria-labelledby="latest-title">
         <div class="section-heading">
-          <h2 id="latest-title">最近文章</h2>
-          <a href="archive.html">查看全部</a>
+          <h2 id="latest-title">最新文章</h2>
+          <a href="archive.html">查看归档</a>
         </div>
-        <article class="entry">
-          <p class="label">占位文章</p>
-          <div>
-            <h3><a href="sample-post.html">示例文章</a></h3>
-            <p>文章摘要待填写。</p>
-          </div>
+        <article>
+          <a class="feature" href="sample-post.html" aria-labelledby="feature-title" aria-describedby="feature-summary">
+            <h3 id="feature-title">示例文章</h3>
+            <div class="feature-details">
+              <p id="feature-summary">文章摘要待填写。</p>
+              <span class="feature-action" aria-hidden="true">阅读文章</span>
+            </div>
+          </a>
         </article>
       </section>
     </main>
-    <footer class="footer">博客</footer>
   </div>
 </body>
 </html>

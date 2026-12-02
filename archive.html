@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   <title>文章归档 | 博客</title>
 </head>
 <body>
@@ -18,18 +18,18 @@
       </nav>
     </header>
     <main id="main">
-      <header class="page-heading">
+      <header class="intro intro-compact">
         <h1>文章归档</h1>
       </header>
-      <article class="entry">
-        <p class="label">占位文章</p>
-        <div>
-          <h2><a href="sample-post.html">示例文章</a></h2>
-          <p>文章摘要待填写。</p>
-        </div>
-      </article>
+      <ul class="entries" aria-label="文章列表">
+        <li>
+          <a class="entry" href="sample-post.html" aria-labelledby="entry-title" aria-describedby="entry-summary">
+            <h2 id="entry-title">示例文章</h2>
+            <p id="entry-summary">文章摘要待填写。</p>
+          </a>
+        </li>
+      </ul>
     </main>
-    <footer class="footer">博客</footer>
   </div>
 </body>
 </html>
