@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script src="theme.js?v=1"></script>
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
   <title>关于 | 博客</title>
 </head>
 <body>
@@ -31,8 +31,13 @@
     </header>
     <main id="main" class="profile">
       <header class="profile-intro">
-        <h1 lang="ja">森上 和成奈</h1>
-        <p class="profile-meta"><span lang="ja-Latn">Morigami Kazunarina</span><span>女 · 27 岁</span></p>
+        <div>
+          <h1 lang="ja">森上 和成奈</h1>
+          <p class="profile-meta"><span lang="ja-Latn">Morigami Kazunarina</span><span>女 · 27 岁</span></p>
+          <p class="profile-current"><span lang="en">Staff Research Scientist, Areca Cultivation</span> · Anthropic</p>
+          <p class="profile-interests">研究方向包括农业计算机视觉、作物水分胁迫监测，以及田间模型在不同地块与季节的泛化。</p>
+        </div>
+        <img class="profile-portrait" src="profile-portrait.jpg" width="480" height="640" alt="森上 和成奈的职业肖像">
       </header>
 
       <section class="profile-section" aria-labelledby="work-title">
@@ -48,6 +53,7 @@
               <li>主导槟榔苗期水分胁迫识别项目，将叶片图像、土壤含水率和巡检记录汇入统一训练集，制定采样与标注规范。</li>
               <li>建立按地块和季节划分的验证集，以图像模型为基线，评估传感器数据对缺水识别的增益。</li>
               <li>建立现场误报复核流程，按逆光、叶片遮挡和传感器漂移归类错误，用于调整采样方案与报警阈值。</li>
+              <li>与田间试验人员共同制定试点验收标准，评审数据采集、模型复现和部署记录。</li>
             </ul>
           </li>
           <li class="profile-row">
@@ -59,6 +65,7 @@
             <ul class="profile-bullets">
               <li>设计温室灌溉对照试验，编制含水率、温湿度和光照传感器的校准与质检规程。</li>
               <li>交付温室试验回放工具，将灌溉日志、传感器读数和定时影像按时间对齐，供研究团队复核异常批次。</li>
+              <li>维护试验数据字典与质量检查脚本，为不同温室的数据合并制定传感器编号、单位与缺测处理规范。</li>
             </ul>
           </li>
         </ul>
@@ -74,6 +81,7 @@
             </div>
             <p class="profile-role">美国 · 计算机科学硕士</p>
             <p>硕士论文《少量标注条件下的温室植物表型识别》</p>
+            <p class="profile-detail">温室视觉实验室研究助理，负责图像采集、标注一致性检查和模型评估。</p>
           </li>
           <li class="profile-row">
             <div class="profile-entry-head">
@@ -82,6 +90,71 @@
             </div>
             <p class="profile-role">日本 · 信息科学学士</p>
             <p>毕业设计《基于定时成像的低成本温室监测系统》</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="profile-section" aria-labelledby="research-title">
+        <h2 id="research-title">代表性研究成果</h2>
+        <ul class="profile-list">
+          <li class="profile-row profile-record">
+            <div>
+              <p><span lang="en">Morigami, K.</span> <cite lang="en">Cross-Site Evaluation of Water Stress Detection in Areca Seedlings</cite></p>
+              <p class="profile-detail">研究报告 · 比较图像基线与传感器融合模型在未见地块上的表现。</p>
+            </div>
+            <time class="profile-period" datetime="2027">2027</time>
+          </li>
+          <li class="profile-row profile-record">
+            <div>
+              <p><span lang="en">Morigami, K.</span> <cite lang="en">Aligning Irrigation Logs with Greenhouse Image Sequences</cite></p>
+              <p class="profile-detail">技术报告 · 记录温室数据的时钟偏差、丢帧和缺测处理方法。</p>
+            </div>
+            <time class="profile-period" datetime="2027">2027</time>
+          </li>
+          <li class="profile-row profile-record">
+            <div>
+              <p><span lang="en">Morigami, K.</span> <cite lang="en">Label-Efficient Phenotyping in Small Greenhouse Datasets</cite></p>
+              <p class="profile-detail">工作论文 · 评估减少人工标注后，模型对叶面积与苗期分类的预测表现。</p>
+            </div>
+            <time class="profile-period" datetime="2026">2026</time>
+          </li>
+        </ul>
+      </section>
+
+      <section class="profile-section" aria-labelledby="talks-title">
+        <h2 id="talks-title">学术交流</h2>
+        <ul class="profile-list">
+          <li class="profile-row profile-record">
+            <div><h3>跨地块视觉模型评估中的数据泄漏</h3><p class="profile-detail">受控环境农业研究交流会 · 口头报告</p></div>
+            <time class="profile-period" datetime="2027">2027</time>
+          </li>
+          <li class="profile-row profile-record">
+            <div><h3>低标注条件下的植物表型识别</h3><p class="profile-detail">布朗尼大学计算机科学研究生论坛 · 海报展示</p></div>
+            <time class="profile-period" datetime="2026">2026</time>
+          </li>
+        </ul>
+      </section>
+
+      <section class="profile-section" aria-labelledby="teaching-title">
+        <h2 id="teaching-title">教学与指导</h2>
+        <ul class="profile-list">
+          <li class="profile-row profile-record">
+            <div><h3>布朗尼大学 · 计算机视觉课程助教</h3><p class="profile-detail">带领图像分类与误差分析实验课，编写作业复现指南，协助学生开展期末项目。</p></div>
+            <p class="profile-period"><time datetime="2025">2025</time>–<time datetime="2026">2026</time></p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="profile-section" aria-labelledby="honors-title">
+        <h2 id="honors-title">奖项与荣誉</h2>
+        <ul class="profile-list">
+          <li class="profile-row profile-record">
+            <p>布朗尼大学计算机科学系研究生研究奖</p>
+            <time class="profile-period" datetime="2026">2026</time>
+          </li>
+          <li class="profile-row profile-record">
+            <p>下北泽大学信息科学部优秀毕业设计奖</p>
+            <time class="profile-period" datetime="2024">2024</time>
           </li>
         </ul>
       </section>
