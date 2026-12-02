@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="博客首页与近期文章。">
   <script src="theme.js?v=1"></script>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
   <title>博客</title>
 </head>
 <body>
@@ -27,7 +27,6 @@
           <svg class="theme-icon theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true" focusable="false">
             <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472 7 7 0 0 0 9.473 9.472Z"></path>
           </svg>
-          <span class="theme-hint" aria-hidden="true">切换明暗主题</span>
         </button>
       </div>
     </header>
@@ -44,18 +43,20 @@
           <h2 id="latest-title">最新文章</h2>
           <a href="archive.html">查看归档</a>
         </div>
-        <article>
-          <a class="feature" href="archinstall-too-convenient.html" aria-labelledby="feature-title" aria-describedby="feature-summary">
-            <h3 id="feature-title">我艹啊，archinstall 太方便了</h3>
-            <div class="feature-details">
-              <div>
-                <time datetime="2026-07-24">2026年7月24日</time>
-                <p id="feature-summary">一次用 archinstall 安装 Arch Linux 的随笔。</p>
-              </div>
-              <span class="feature-action" aria-hidden="true">阅读文章</span>
-            </div>
-          </a>
-        </article>
+        <ul class="entries home-entries" aria-labelledby="latest-title">
+          <li>
+            <a class="entry feature" href="archinstall-too-convenient.html" aria-labelledby="feature-title" aria-describedby="feature-summary">
+              <h3 id="feature-title">我艹啊，archinstall 太方便了</h3>
+              <p id="feature-summary"><time datetime="2026-07-24">2026年7月24日</time>一次用 archinstall 安装 Arch Linux 的随笔。</p>
+            </a>
+          </li>
+          <li>
+            <a class="entry" href="yesterdays-fools.html" aria-labelledby="home-essay-title" aria-describedby="home-essay-summary">
+              <h3 id="home-essay-title">以前的人真笨，以前的人真难</h3>
+              <p id="home-essay-summary"><time datetime="2026-07-14">2026年7月14日</time>从一百年后回望今天，谈职业、选择与生存。</p>
+            </a>
+          </li>
+        </ul>
       </section>
     </main>
   </div>
