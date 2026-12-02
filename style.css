@@ -146,7 +146,55 @@ a:hover { text-decoration-thickness: 0.12em; }
 .verse figcaption { margin-block-start: 0.55rem; color: var(--verse-ink); font-size: 0.9rem; }
 .intro-home blockquote { font-size: clamp(1.125rem, 1.9vw, 1.45rem); text-wrap: balance; }
 .intro-home .verse figcaption { margin-block-start: 0.3rem; }
-.about-verse { margin-block-start: 2.5rem; }
+.profile { max-width: 54rem; margin-inline: auto; }
+.profile-intro { padding-block: clamp(2.1rem, 6vw, 4.25rem) clamp(1.7rem, 4vw, 3rem); }
+.profile-intro h1 { font-size: clamp(2.35rem, 6vw, 4.25rem); }
+.profile-reading { margin-block-start: 0.65rem; color: var(--muted); font: 1.2rem/1.4 var(--serif); }
+.profile-meta { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; margin-block-start: 0.45rem; color: var(--muted); font-size: 0.95rem; }
+.profile-summary { max-width: 38rem; margin-block-start: 1.25rem; }
+
+.profile-section {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: 0.75rem 1.5rem;
+  padding-block: 1.35rem;
+  border-block-start: 1px solid var(--rule);
+}
+
+.profile-section h2 { font-size: 1rem; }
+.profile-list { margin: 0; padding: 0; list-style: none; }
+
+.profile-row {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.3rem 1.15rem;
+}
+
+.profile-row + .profile-row {
+  border-block-start: 1px solid var(--rule);
+  margin-block-start: 1rem;
+  padding-block-start: 1rem;
+}
+
+.profile-row h3 { font: 700 1.15rem/1.4 var(--serif); }
+.profile-period { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.profile-role { color: var(--muted); margin-block: 0.18rem 0.35rem; }
+.profile-row p { overflow-wrap: anywhere; }
+
+.about-verse {
+  margin-block-start: 1.6rem;
+  margin-inline-start: min(9.5rem, 18%);
+}
+
+@media (max-width: 44rem) {
+  .profile-section { grid-template-columns: minmax(0, 1fr); }
+  .about-verse { margin-inline-start: 0; }
+}
+
+@media (max-width: 30rem) {
+  .profile-row { grid-template-columns: minmax(0, 1fr); }
+}
 
 h1 {
   font-size: clamp(2.55rem, 6.6vw, 5.9rem);

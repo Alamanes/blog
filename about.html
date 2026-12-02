@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script src="theme.js?v=1"></script>
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
   <title>关于 | 博客</title>
 </head>
 <body>
@@ -29,13 +29,72 @@
         </button>
       </div>
     </header>
-    <main id="main">
-      <header class="intro intro-compact">
-        <h1>关于</h1>
+    <main id="main" class="profile">
+      <header class="profile-intro">
+        <h1 lang="ja">森上 和成奈</h1>
+        <p class="profile-reading" lang="ja-Latn">Morigami Kazunarina</p>
+        <p class="profile-meta"><span lang="ja">もりがみ かずなりな</span><span>女 · 27 岁</span></p>
+        <p class="profile-summary">我研究机器学习在农业现场的应用，目前主要做槟榔栽培。最近关心的问题是，模型能否分辨一株苗是真的缺水，还是仅仅换了个光照角度。</p>
       </header>
-      <div class="prose">
-        <p>关于页面待填写。</p>
-      </div>
+
+      <section class="profile-section" aria-labelledby="work-title">
+        <h2 id="work-title">研究经历</h2>
+        <ul class="profile-list">
+          <li class="profile-row">
+            <p class="profile-period"><time datetime="2027">2027</time> 年至今</p>
+            <div>
+              <h3>Anthropic</h3>
+              <p class="profile-role" lang="en">Staff Research Scientist, Areca Cultivation</p>
+              <p>负责槟榔栽培的多模态监测与评估。把叶片图像、苗床传感器读数和人工巡检记录对齐，评估同一个模型在不同地块与季节里的表现。</p>
+            </div>
+          </li>
+          <li class="profile-row">
+            <p class="profile-period"><time datetime="2026">2026</time>–<time datetime="2027">2027</time></p>
+            <div>
+              <h3>终末地工业</h3>
+              <p class="profile-role">高级研究员</p>
+              <p>负责受控环境农业的传感器校准和试验设计。把灌溉记录、传感器故障和作物异常分开归档，让跨温室的试验结果可以复核。</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="profile-section" aria-labelledby="education-title">
+        <h2 id="education-title">教育经历</h2>
+        <ul class="profile-list">
+          <li class="profile-row">
+            <p class="profile-period"><time datetime="2024">2024</time>–<time datetime="2026">2026</time></p>
+            <div>
+              <h3>布朗尼大学</h3>
+              <p class="profile-role">美国 · 计算机科学硕士</p>
+              <p>研究方向为机器学习与计算机视觉，硕士课题关注稀疏标注条件下的植物表型识别。</p>
+            </div>
+          </li>
+          <li class="profile-row">
+            <p class="profile-period"><time datetime="2020">2020</time>–<time datetime="2024">2024</time></p>
+            <div>
+              <h3>下北泽大学</h3>
+              <p class="profile-role">日本 · 信息科学学士</p>
+              <p>毕业设计是一套低成本的温室监测系统，用气象记录和定时拍摄的数据追踪幼苗生长。</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="profile-section" aria-labelledby="projects-title">
+        <h2 id="projects-title">代表项目</h2>
+        <ul class="profile-list">
+          <li class="profile-row profile-project">
+            <h3>槟榔苗床观察</h3>
+            <p>按地块和季节留出测试数据，评估苗期异常识别。模型拿不准的样本送回复核，再用人工判断更新误报记录。</p>
+          </li>
+          <li class="profile-row profile-project">
+            <h3>温室回放工具</h3>
+            <p>把施水记录、环境传感器和定时照片放在同一条时间轴上，方便研究员回看一次灌溉后究竟发生了什么。</p>
+          </li>
+        </ul>
+      </section>
+
       <figure class="verse about-verse">
         <blockquote><p>光照在黑暗里，黑暗却不接受光。</p></blockquote>
         <figcaption>约翰福音 1:5 · 和合本</figcaption>
