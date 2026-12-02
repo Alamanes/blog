@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script src="theme.js?v=1"></script>
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <title>关于 | 博客</title>
 </head>
 <body>
@@ -32,29 +32,34 @@
     <main id="main" class="profile">
       <header class="profile-intro">
         <h1 lang="ja">森上 和成奈</h1>
-        <p class="profile-reading" lang="ja-Latn">Morigami Kazunarina</p>
-        <p class="profile-meta"><span lang="ja">もりがみ かずなりな</span><span>女 · 27 岁</span></p>
-        <p class="profile-summary">我研究机器学习在农业现场的应用，目前主要做槟榔栽培。最近关心的问题是，模型能否分辨一株苗是真的缺水，还是仅仅换了个光照角度。</p>
+        <p class="profile-meta"><span lang="ja-Latn">Morigami Kazunarina</span><span>女 · 27 岁</span></p>
       </header>
 
       <section class="profile-section" aria-labelledby="work-title">
-        <h2 id="work-title">研究经历</h2>
+        <h2 id="work-title">工作经历</h2>
         <ul class="profile-list">
           <li class="profile-row">
-            <p class="profile-period"><time datetime="2027">2027</time> 年至今</p>
-            <div>
+            <div class="profile-entry-head">
               <h3>Anthropic</h3>
-              <p class="profile-role" lang="en">Staff Research Scientist, Areca Cultivation</p>
-              <p>负责槟榔栽培的多模态监测与评估。把叶片图像、苗床传感器读数和人工巡检记录对齐，评估同一个模型在不同地块与季节里的表现。</p>
+              <p class="profile-period"><time datetime="2027">2027</time>–至今</p>
             </div>
+            <p class="profile-role" lang="en">Staff Research Scientist, Areca Cultivation</p>
+            <ul class="profile-bullets">
+              <li>主导槟榔苗期水分胁迫识别项目，将叶片图像、土壤含水率和巡检记录汇入统一训练集，制定采样与标注规范。</li>
+              <li>建立按地块和季节划分的验证集，以图像模型为基线，评估传感器数据对缺水识别的增益。</li>
+              <li>建立现场误报复核流程，按逆光、叶片遮挡和传感器漂移归类错误，用于调整采样方案与报警阈值。</li>
+            </ul>
           </li>
           <li class="profile-row">
-            <p class="profile-period"><time datetime="2026">2026</time>–<time datetime="2027">2027</time></p>
-            <div>
+            <div class="profile-entry-head">
               <h3>终末地工业</h3>
-              <p class="profile-role">高级研究员</p>
-              <p>负责受控环境农业的传感器校准和试验设计。把灌溉记录、传感器故障和作物异常分开归档，让跨温室的试验结果可以复核。</p>
+              <p class="profile-period"><time datetime="2026">2026</time>–<time datetime="2027">2027</time></p>
             </div>
+            <p class="profile-role">高级研究员</p>
+            <ul class="profile-bullets">
+              <li>设计温室灌溉对照试验，编制含水率、温湿度和光照传感器的校准与质检规程。</li>
+              <li>交付温室试验回放工具，将灌溉日志、传感器读数和定时影像按时间对齐，供研究团队复核异常批次。</li>
+            </ul>
           </li>
         </ul>
       </section>
@@ -63,36 +68,36 @@
         <h2 id="education-title">教育经历</h2>
         <ul class="profile-list">
           <li class="profile-row">
-            <p class="profile-period"><time datetime="2024">2024</time>–<time datetime="2026">2026</time></p>
-            <div>
+            <div class="profile-entry-head">
               <h3>布朗尼大学</h3>
-              <p class="profile-role">美国 · 计算机科学硕士</p>
-              <p>研究方向为机器学习与计算机视觉，硕士课题关注稀疏标注条件下的植物表型识别。</p>
+              <p class="profile-period"><time datetime="2024">2024</time>–<time datetime="2026">2026</time></p>
             </div>
+            <p class="profile-role">美国 · 计算机科学硕士</p>
+            <p>硕士论文《少量标注条件下的温室植物表型识别》</p>
           </li>
           <li class="profile-row">
-            <p class="profile-period"><time datetime="2020">2020</time>–<time datetime="2024">2024</time></p>
-            <div>
+            <div class="profile-entry-head">
               <h3>下北泽大学</h3>
-              <p class="profile-role">日本 · 信息科学学士</p>
-              <p>毕业设计是一套低成本的温室监测系统，用气象记录和定时拍摄的数据追踪幼苗生长。</p>
+              <p class="profile-period"><time datetime="2020">2020</time>–<time datetime="2024">2024</time></p>
             </div>
+            <p class="profile-role">日本 · 信息科学学士</p>
+            <p>毕业设计《基于定时成像的低成本温室监测系统》</p>
           </li>
         </ul>
       </section>
 
-      <section class="profile-section" aria-labelledby="projects-title">
-        <h2 id="projects-title">代表项目</h2>
-        <ul class="profile-list">
-          <li class="profile-row profile-project">
-            <h3>槟榔苗床观察</h3>
-            <p>按地块和季节留出测试数据，评估苗期异常识别。模型拿不准的样本送回复核，再用人工判断更新误报记录。</p>
-          </li>
-          <li class="profile-row profile-project">
-            <h3>温室回放工具</h3>
-            <p>把施水记录、环境传感器和定时照片放在同一条时间轴上，方便研究员回看一次灌溉后究竟发生了什么。</p>
-          </li>
-        </ul>
+      <section class="profile-section" aria-labelledby="skills-title">
+        <h2 id="skills-title">研究与技术</h2>
+        <dl class="profile-skills">
+          <div>
+            <dt>研究方法</dt>
+            <dd>计算机视觉、多模态数据融合、对照试验设计、跨地块模型评估</dd>
+          </div>
+          <div>
+            <dt>工具</dt>
+            <dd>Python、PyTorch、OpenCV、SQL、Git</dd>
+          </div>
+        </dl>
       </section>
 
       <figure class="verse about-verse">
